@@ -1,5 +1,5 @@
 /* MT Operation Dashboard - service worker: always try the network first, use the last saved copy when offline */
-const C = 'mt-ops-v4';
+const C = 'mt-ops-v4.1.1';
 const KEEP = /\.(js|html|webmanifest|png)$|\/$/;
 const key = u => { const x = new URL(u); return x.origin + x.pathname; };
 self.addEventListener('install', () => self.skipWaiting());
